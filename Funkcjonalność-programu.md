@@ -5,7 +5,7 @@ W pliku logu mogą znajdować się informacje z wielu dni. W każdym dniu mogło
 Raport zawiera:
 * datę wywołania polecenia `robocopy`
 * nazwę kopiowanego katalogu
-* ilość skopiowany katalogów i podkatalogów
+* ilość skopiowanych katalogów i podkatalogów
 * ilość skopiowanych plików
 * ilość pominiętych plików
 * ilość błędów
