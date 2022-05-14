@@ -10,4 +10,4 @@ Raport zawiera:
 * ilość pominiętych plików
 * ilość błędów
 
-Jeżeli w pliku logu zostaną znalezione błędy kopiowania, to na początku raportu będzie wyświetlony komunikat o tym fakcie
+Jeżeli w pliku logu zostaną znalezione błędy kopiowania, to na końcu raportu będzie wyświetlony komunikat o tym fakcie
